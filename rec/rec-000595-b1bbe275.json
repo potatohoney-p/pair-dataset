@@ -1,0 +1,13 @@
+{
+  "record_id": "rec-000595",
+  "phase": "archive",
+  "metric": "staleness",
+  "value": 62.131,
+  "sample_size": 3884,
+  "digest": "06adbdf1984b046e22b7c538f85abcb1",
+  "window": {
+    "start": "2026-12-11",
+    "span_hours": 168
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
