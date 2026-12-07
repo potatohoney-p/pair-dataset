@@ -1,0 +1,13 @@
+{
+  "record_id": "pairr-005006",
+  "phase": "normalize",
+  "metric": "coverage",
+  "value": 79.3489,
+  "sample_size": 2531,
+  "digest": "cff174233a00f81080ae6f47a993cfad",
+  "window": {
+    "start": "2026-06-06",
+    "span_hours": 6
+  },
+  "notes": "deterministic fixture generated for harness validation"
+}
